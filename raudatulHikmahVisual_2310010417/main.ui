@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Sistem Informasi Perikanan</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <widget class="QLabel" name="labelJudul">
+      <property name="font">
+       <font>
+        <pointsize>20</pointsize>
+        <weight>75</weight>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="text">
+       <string>SISTEM INFORMASI DATA PERIKANAN</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuData">
+    <property name="title">
+     <string>Menu Data</string>
+    </property>
+    <addaction name="actionProduk"/>
+    <addaction name="actionUKM"/>
+    <addaction name="actionKegiatan"/>
+    <addaction name="separator"/>
+    <addaction name="actionKomentar"/>
+    <addaction name="actionPengurus"/>
+   </widget>
+   <addaction name="menuData"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+
+  <action name="actionProduk">
+   <property name="text">
+    <string>Data Produk</string>
+   </property>
+  </action>
+  <action name="actionUKM">
+   <property name="text">
+    <string>Data UKM</string>
+   </property>
+  </action>
+  <action name="actionKegiatan">
+   <property name="text">
+    <string>Data Kegiatan</string>
+   </property>
+  </action>
+  <action name="actionKomentar">
+   <property name="text">
+    <string>Data Komentar</string>
+   </property>
+  </action>
+  <action name="actionPengurus">
+   <property name="text">
+    <string>Data Pengurus</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
